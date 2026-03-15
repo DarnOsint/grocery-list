@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>🛒 Grocery List</h1>
+            <div class="stats">
+                <span id="totalCount">0 items</span>
+                <span id="checkedCount">0 checked</span>
+            </div>
+        </header>
+
+        <form id="addForm" class="add-form">
+            <input type="text" id="itemInput" placeholder="Item name..." autocomplete="off" required>
+            <input type="number" id="qtyInput" placeholder="Qty" min="1" value="1">
+            <button type="submit" class="btn btn-add">Add</button>
+        </form>
+
+        <div class="actions">
+            <button id="clearCheckedBtn" class="btn btn-clear">Clear Checked</button>
+            <button id="clearAllBtn" class="btn btn-clear-all">Clear All</button>
+            <button id="shareBtn" class="btn btn-share">📋 Copy List</button>
+        </div>
+
+        <div id="categories" class="categories"></div>
+
+        <div id="emptyState" class="empty-state">
+            <p>Your grocery list is empty.</p>
+            <p>Add items above to get started!</p>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
